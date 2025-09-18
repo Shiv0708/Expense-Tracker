@@ -1,0 +1,5 @@
+/* Blur effect for background when modal is open */
+.modal-blur > *:not(.fixed):not(.z-50) {
+  filter: blur(6px) brightness(0.95);
+  transition: filter 0.3s;
+}
